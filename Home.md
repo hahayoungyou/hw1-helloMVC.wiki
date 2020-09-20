@@ -10,4 +10,4 @@ customerservice 에 있는 addcustomer method를 이용하여(service.addCustome
 registerfail.jsp, registerSuccess.jsp로 정보를 보내서 html로 나타나게 한다.
 
 
-registerfor(jsp)->Doregister(servlet)->customer(beans)->(customerservice)->registerfail,registersuccess(jsp)
+registerfor(jsp)->Doregister(servlet)->customer(beans)->(customerservice.java(business logic)->registerfail,registersuccess(jsp)
