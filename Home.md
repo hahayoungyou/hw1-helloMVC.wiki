@@ -11,4 +11,4 @@ customerservice (business logic)에 있는 addcustomer method를 이용하여(se
 forwarding 하여 registerfail.jsp, registerSuccess.jsp로 정보를 보내서 html로 나타나게 한다.
 
 
-registerfor(jsp)->Doregister(servlet)((customerservice.java(business logic)->customer(beans))->registerfail,registersuccess(jsp)
+registerfor(jsp)->Doregister(servlet(C))((customerservice.java(business logic)->customer(beans(M)))->registerfail,registersuccess(jsp(V))
